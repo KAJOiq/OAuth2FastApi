@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Env & secrets
+.env
+.env.*
+*.env
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# Build / Dist / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Caches / Logs / Test Artifacts
+.pytest_cache/
+.coverage*
+htmlcov/
+.tox/
+.mypy_cache/
+.pyre/
+ruff_cache/
+*.log
+
+# Databases
+app.db
+*.sqlite3
+
+# Alembic (keep the migrations folder, just ignore caches)
+migrations/versions/__pycache__/
+migrations/*.pyc
+
+# Uvicorn / PIDs
+*.pid
+
+# Local overrides
+*.local
